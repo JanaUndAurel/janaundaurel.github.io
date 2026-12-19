@@ -4,32 +4,24 @@ Stand: 19.12.2026
 
 OFFENE FRAGEN
 
-[ ] Parken: Mit dem Nachbarn klären, wo die Gäste parken können und ob
+[ ] Parken und Wohnwagen: Mit dem Nachbarn klären, wo die Gäste parken können und ob
     Autos über Nacht stehen bleiben dürfen.
     Auf der Seite steht bis dahin: "Wo ihr parken könnt, ergänzen wir
     hier noch."
 
-[ ] Wohnwagen: Klären, ob Wohnwagen und Camper auf das Gelände können.
-    Auf der Seite steht bis dahin: "Ob auch Wohnwagen möglich sind,
-    klären wir noch."
-
 [ ] Fotos: Wie soll der Austausch ablaufen? Die Rubrik "Fotos" gibt es
-    schon, sie enthält bisher nur einen kurzen Hinweis. Zu klären:
-    - Sollen Gäste nur ansehen und herunterladen oder auch eigene Fotos
-      hochladen?
-    - Wie kommen sie an den Zugang zur verschlüsselten Dropbox? Die Seite
-      hat kein Passwort. Deshalb sollte das Dropbox-Passwort nicht auf
-      der Seite stehen.
+    schon, sie enthält bisher nur einen kurzen Hinweis. 
+    - Gäste sollen zunächst nur hochladen können. 
+    - Später dann nur runterladen
+    - Passwortschutz ist wichtig
+    - MEGA ist ein möglicher anbieter
 
 
 NOCH ZU ERLEDIGEN
 
-[ ] Willkommenstext neu formulieren. Der jetzige Text ist vorläufig.
-
-[ ] Seite auf einem echten Handy testen: Menü, Tag-/Nacht-Modus, Links.
-
-[ ] "Karte anzeigen" im normalen Browser anklicken. Im automatischen Test
-    blieb das Kartenbild leer.
+[ ] Seite auf einem echten Handy testen: Menü, Tag-/Nacht-Modus, Links. 
+- Seite lief bei Aurel nicht
+- Rechner checken?
 
 
 KURZ VOR DER FEIER
@@ -40,5 +32,4 @@ KURZ VOR DER FEIER
 
 NACH DER FEIER
 
-[ ] Fotos in die verschlüsselte Dropbox legen, die Rubrik "Fotos"
-    ergänzen und den Gästen den Zugang schicken.
+[ ] Fotos verwalten?
