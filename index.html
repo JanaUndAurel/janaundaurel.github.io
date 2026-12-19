@@ -127,6 +127,8 @@
   .streifen h2 { padding-bottom: 2px; }
   .streifen canvas { flex: 1; min-width: 0; height: 90px; image-rendering: pixelated; }
   .inhalt { padding-top: 2rem; }
+  /* Überschrift und Text bilden einen Satz */
+  #willkommen .inhalt { padding-top: .5rem; }
 
   .gross { max-width: 34ch; font-size: clamp(1.375rem, 1rem + 1.6vw, 2rem); line-height: 1.35; text-wrap: pretty; }
   .absaetze > * + * { margin-top: 1rem; }
@@ -175,6 +177,14 @@
   .hotels li:last-child { border-bottom: 1px solid var(--tinte); }
   .weg { font-size: 20px; line-height: 1.5rem; white-space: nowrap; }
   .hotels h4 { font-size: 1.1875rem; line-height: 1.5rem; }
+  .barrierefrei {
+    width: 26px;
+    height: 28px;
+    display: block;
+    margin-top: .35rem;
+    fill: currentColor;
+    shape-rendering: crispEdges;
+  }
   .preise { grid-column: 2; font-variant-numeric: tabular-nums; }
 
   .fragen { max-width: 50rem; padding-top: 1rem; }
@@ -231,7 +241,6 @@
     section { padding-top: 7rem; }
     main { padding-bottom: 9rem; }
     h1, h2 { font-size: 50px; }
-    h1 { font-size: 40px; }
     .streifen h2 { padding-bottom: 5px; }
     .streifen { gap: 2rem; }
     .streifen canvas { height: 120px; }
@@ -324,10 +333,10 @@
 
   <section id="willkommen">
     <div class="innen">
-      <h1>Willkommen zu unserer Hochzeitsfeier!</h1>
+      <h1>Wir heiraten</h1>
       <div class="inhalt absaetze gross">
         <!-- TODO: vorläufiger Willkommenstext, wird noch neu formuliert (siehe todo.txt) -->
-        <p>Wir heiraten und möchten das mit euch feiern. Die Trauung liegt dann schon hinter uns, es geht also direkt mit dem Fest los.</p>
+        <p>und möchten das mit euch feiern. Die Trauung liegt dann schon hinter uns, es geht also direkt mit dem Fest los.</p>
         <p>Hier findet ihr alles zu Anreise und Übernachtung und Antworten auf die häufigsten Fragen.</p>
         <p>Wir freuen uns auf euch!<br>Jana &amp; Aurel</p>
       </div>
@@ -423,7 +432,7 @@
               <p class="preise">Einzelzimmer ab 55&nbsp;€<br>Doppelzimmer ab 65&nbsp;€</p>
             </li>
             <li>
-              <span class="weg">6,5 km</span>
+              <span class="weg">6,5 km <svg class="barrierefrei" viewBox="0 0 13 14" role="img" aria-label="Barrierefrei"><title>Barrierefrei</title><path d="M3 0h2v1h-2zM3 1h2v1h-2zM3 3h2v1h-2zM3 4h2v1h-2zM3 5h6v1h-6zM1 6h1v1h-1zM3 6h2v1h-2zM0 7h2v1h-2zM3 7h7v1h-7zM0 8h1v1h-1zM9 8h2v1h-2zM0 9h1v1h-1zM10 9h1v1h-1zM0 10h1v1h-1zM7 10h1v1h-1zM10 10h2v1h-2zM0 11h2v1h-2zM6 11h2v1h-2zM11 11h2v1h-2zM1 12h6v1h-6zM2 13h4v1h-4z"/></svg></span>
               <div>
                 <h4><a href="https://www.ihg.com/holidayinnexpress/hotels/de/de/recklinghausen/zplmt/hoteldetail" target="_blank" rel="noopener noreferrer">Holiday Inn Express</a></h4>
                 <p>Herrenstraße 8, 45657 Recklinghausen</p>
@@ -431,7 +440,7 @@
               <p class="preise">Einzelzimmer ab 96&nbsp;€<br>Doppelzimmer ab 106&nbsp;€</p>
             </li>
             <li>
-              <span class="weg">6,5 km</span>
+              <span class="weg">6,5 km <svg class="barrierefrei" viewBox="0 0 13 14" role="img" aria-label="Barrierefrei"><title>Barrierefrei</title><path d="M3 0h2v1h-2zM3 1h2v1h-2zM3 3h2v1h-2zM3 4h2v1h-2zM3 5h6v1h-6zM1 6h1v1h-1zM3 6h2v1h-2zM0 7h2v1h-2zM3 7h7v1h-7zM0 8h1v1h-1zM9 8h2v1h-2zM0 9h1v1h-1zM10 9h1v1h-1zM0 10h1v1h-1zM7 10h1v1h-1zM10 10h2v1h-2zM0 11h2v1h-2zM6 11h2v1h-2zM11 11h2v1h-2zM1 12h6v1h-6zM2 13h4v1h-4z"/></svg></span>
               <div>
                 <h4><a href="https://www.parkhotel-engelsburg.de/" target="_blank" rel="noopener noreferrer">Parkhotel Engelsburg Best Western</a></h4>
                 <p>Augustinessenstraße 10, 45657 Recklinghausen</p>
@@ -460,19 +469,11 @@
       <div class="fragen">
         <details>
         <summary>Bis wann sollen wir zu- oder absagen?</summary>
-        <p>Bitte gebt uns bis zum <strong>30. April 2027</strong> Bescheid, auf den üblichen Wegen: per Mail, WhatsApp oder Telefon. Sagt uns dabei, wer von euch kommt. Auch über eine kurze Absage sind wir froh, weil sie uns beim Planen hilft.</p>
-      </details>
-        <details>
-        <summary>Was ist, wenn uns kurzfristig etwas dazwischenkommt?</summary>
-        <p>Das kann passieren! Meldet euch dann bitte so früh wie möglich bei Jana oder Aurel, auf den üblichen Wegen.</p>
+        <p>Bitte gebt uns bis zum <strong>30. April 2027</strong> Bescheid.</p>
       </details>
         <details>
         <summary>Dürfen wir unsere Kinder mitbringen?</summary>
         <p>Ja, sehr gerne! Sagt uns bei der Zusage bitte, wie viele Kinder mitkommen und wie alt sie sind, damit wir Plätze und Essen einplanen können.</p>
-      </details>
-        <details>
-        <summary>Darf ich eine Begleitung mitbringen?</summary>
-        <p>Eingeladen sind alle, die auf eurer Einladung stehen. Seid ihr unsicher, ob eure Begleitung mitgemeint ist? Dann fragt uns einfach.</p>
       </details>
         <details>
         <summary>Was sollen wir anziehen?</summary>
@@ -481,10 +482,6 @@
         <details>
         <summary>Was gibt es zu essen und zu trinken?</summary>
         <p>Es gibt vegetarisches und veganes Essen und eine offene Bar.</p>
-      </details>
-        <details>
-        <summary>Was ist mit Allergien und Unverträglichkeiten?</summary>
-        <p>Schreibt uns das bitte gleich bei eurer Zusage. Wir geben es an die Küche weiter. Bei schweren Allergien meldet euch bitte zusätzlich persönlich bei uns, damit wir alles in Ruhe klären können.</p>
       </details>
         <details>
         <summary>Was ist, wenn es regnet?</summary>
