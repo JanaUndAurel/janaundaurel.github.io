@@ -1,43 +1,1079 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <title>Jana &amp; Aurel</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jana &amp; Aurel – 14. August 2027</title>
+<!-- Suchmaschinen sollen die Seite nicht anzeigen. Das ist kein Passwortschutz. -->
+<meta name="robots" content="noindex, nofollow">
+<style>
+  /* Eigene Pixelschrift, passend zum Bild. 1 Schriftpixel = font-size / 10. */
+  @font-face {
+    font-family: "Hofpixel";
+    src: url(data:font/woff2;base64,d09GMgABAAAAAAfwAAoAAAAAHJAAAAeiAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAgVoKqXidGwE2AiQDglgLgS4ABCAFYweFRhvPFCNSco6B+OsD25j5WLcgqFEnBeEGPbexoDXJwfvTLQoexwW4zW4K4vcrXWYNIfFDHQ7i2gfP0/6+c2fmQ22FSQtXsG2WkZyKSmFIdGd9Juz3202eTDBrNFKnfveQAikzdQ7k0apXrQ3YQjtPEBh8fhf/5fgnS5lPe655x/yNLKXMJ7iD8w4ledtBlhpO2DaPYZrwqYold+P/sbF5iZxIvOv9z5U2P3NEBSBZYasBndmZ//d38jOXd5vNHnC2QHtFzJbRSBbq5KkCC1njyFdI322odmQ6o62LEBoL/++/Ba2+pHGhbAtXQdOqUMUeh1p7oK0T8/M2uSCVX/VeEmBSmsMAh/skwx+nkPwcQ8c3qWSTSx7F1HPwccIl9zzxzj//rWKj7YHjAJYk0skh3spSOtq/JsQrIeffr22Z2qYQ+Ble/8anC+GHNHJoHyb8YinIyKnwifBIz1DtHTRI3JjrDtxhkCCIIVCylwG4EwDtqoLCtIsMIJOEHsEb+E0nZfgWBcGUuV4cDrhprAAOHUAHJCqdpISAkdGAtVkfiqCWmapZX6GdZbWqve672763bugbO0Cn5juNredjpTdEdue2ccOjItd73pEahhL6Zg02MAmd5MSS0OyGBKiFm7cxREyP5NAAQSfe1azeg3t+11kqDfbG7mvAXoxKJCH15mJs+sSzgLokuwXtg1KQoqTb1jHvEb72iATjs2GgLGyj7GmYRlXX29u+Rb0qcARzRtHWw+NMzS5y1Rtn4y71LSaI4TinrnyOy3WKF438Ek7o1VyhRdkDPeDdZnmca61I6C4TfEZpq/N+9B6pSxf55nwjCrXRMozGXQiaU1ccF+eQI5GI0WGbPCeexnPexcZdTtNCqXLjPvZdr+kLLhqQiga8cZtmVAe2xGv8V1OZDWWjmqckcQ//SjKeMryDRd5NN5ioQVoIznLDrBWBBSVxuKfqDQ1IGQh1IS5TLI3lFUEUzvVTDgL4ghfNx5NNhkp0MfiF3itLh66ARkCtTbKB4iAAqgkmWVdeWKrycqzIrMlu64NxqBcfuFez6X5IlQRnNhRQ2fklJhHKOBVqiDEQWDaFs/Stia0qSpgBpYdGpklRO8RK7cuNy9GY15nBCs98fYkjojOyh/VBihIw9rW8ubgkNB5jvjlFRmZzF3skc6zUyl+pJPQGzUX12eUiC/Q85Lc1bec0A94D8aF7kJT2hujSyTikRJ0Pj0wK1awwtTELMpEjuFdQJPKwo9S49Ns4h9kOyTtJS8DxSm7hoFTr8rfiZSIDg6KOPNt0gPsSjp4FkLMga9JgsRpfzxnlIaiGfKKgpRBRFoIl0V80WQMeJAQF8lRkAhGSV1nHQK+8PJ+aZY8DtjOVplxYdVSyvHiJdN7cWvQDqHffHCRxcI5QeBtZ7bv6DpgGEywbTecPmuCeeOnTaEUHZ+ntuWYRotcLZHDz94p3noBxoqZBsAAKX2h0+BgIoeAgQMxlb1imVtFRCdIFR7ncZ+Xl1qFH1u0m2p/97zfLaFcmvMnSI1E+Qug+g5EYEkKlzS26ncaywff1l4l2w1jKS7lKtHHEOZe0uQ9QiPE3XXws6RBn8uEQJl3uAMNZ7PkAYkMv1aaQc/HpronNgHHY9hvfusYG68K+l9L0FEEYM9FKSgDZ4vA0UTdi0ojgkGwsGXdxuc2LftVHUvi+qvIV88U3RnI8Y00ZSh6IjdFujoOJ+3FAug7zAzU6e5v+7kWBJZ2ImDocMPODS9xgOjMTD1aWzN4AQlAjbUVGLb6KM3GWAVE7VL4PsnTjF0v4QTWrvxpoLYQh0yTG60lCveYMqYAxYGgAjVNxB6haBBEWo3ekV0+Z7NviQwklwnNhhqgpwFodBVcbOwkgW6xOF1Huy2vH46aKJ5l5tKmL4hT2lkQxqW8+63E0E9LHpLLMibJkNVZdrYN/G5bNzeEru4gsgS338iLIw4YnUZ/LPBZrsNE5DBk3r88FEUyCh+9AgxIk13SwN9fHTnPEmixFPgCFFpWpI7e510cFVcV81oE3YSfQrDqryy8Sh0jSXKrv2EMSHVNzEIkYjs4IDMnLdVsbY8YzGM6TuCrpmw8gkbdURNztlNfDi0NC7UQ3UE+wKnNB2S4Rx+zs4crsZPMilg11ZkVN0139GmN1H4zK/PtGE/ZQun+ydfzNtwz6nJZ/gK9wHYArOeHXmzvREIz6V/O/QtUu6JQf7Hur5YRurVVtluzat8eQ32HMhTpCP4FksD++/J6uvUvWLJcBZtktKsogsWgK9pJqMukjFHvFsCBVjgM0MbMIjzzH9IQjMsMzCHjcst/9e33m/6N+B8oYoZtR+pili0HKgd4ept5voY1xFPv/uBrQwhAoDA1adOjhCCQKd7jHA4lModLoDCaLzQFAiMvjC4QisUQqkyuUKrVGq9MbjCazxWqzO5wut8frwwmSohmW4/EFQpFYIpXJFUrVni8InoCAQUDBwCEgoeBBw8D616wACAQMAgoGDgHpV7MhEDAIKBg4BCQUPGgYWP+aHQCBgEFAwcAhIP1qmnPLEp81v10jYWBihgYIBAwCCgYO4SfTVPlB9dDtSTct0F0LhqwJuZkLzkWDdN50Cx4AAA==) format("woff2");
+  }
+
+  :root {
+    --papier: #fff;
+    --tinte: #000;
+    --kopf: 3.5rem;
+    --rand: clamp(1rem, 4vw, 3rem);
+    --boden: 3px;
+    --pixel: "Hofpixel", ui-monospace, Consolas, monospace;
+  }
+  :root.nacht {
+    --papier: #000;
+    --tinte: #fff;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--kopf);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    background: var(--papier);
+    color: var(--tinte);
+    font: 1.0625rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    overflow-wrap: break-word;
+  }
+
+  a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: .2em; }
+  a:hover { background: var(--tinte); color: var(--papier); text-decoration-color: transparent; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--tinte); outline-offset: 4px; }
+
+  h1, h2, dt, .name, .weg { font-family: var(--pixel); font-weight: normal; }
+  h1, h2, h3, h4, p, ul, address { margin: 0; }
+  h3 { font-size: 1.25rem; line-height: 1.3; font-weight: 700; }
+  address { font-style: normal; }
+
+  /* ---------- Menü ---------- */
+  .kopf {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--papier);
+    border-bottom: var(--boden) solid var(--tinte);
+  }
+  .kopf-innen {
+    min-height: calc(var(--kopf) - var(--boden));
+    padding: 0 var(--rand);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .name { font-size: 20px; line-height: 1; padding: .75rem 0; text-decoration: none; }
+  .name:hover { background: none; color: inherit; }
+  .menue ul { display: flex; gap: .5rem; padding: 0; list-style: none; }
+  .menue a { display: block; padding: .5rem .7rem; font: 20px/1 var(--pixel); text-decoration: none; }
+  .menue li:last-child a { margin-right: -.7rem; }
+
+  .hamburger {
+    display: none;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-right: -.6rem;
+    padding: 0 .6rem;
+    background: none;
+    border: 0;
+  }
+  .hamburger span { display: block; height: 4px; margin: 4px 0; background: var(--tinte); }
+
+  /* ---------- Bild oben ---------- */
+  .held { position: relative; overflow: hidden; }
+  .eckdaten { margin: 0; padding: 1.5rem var(--rand) 0; font-size: 1.125rem; line-height: 1.45; font-weight: 600; }
+  .eckdaten div { display: flex; gap: 1rem; }
+  .eckdaten div + div { margin-top: .75rem; }
+  .eckdaten dt { flex: 0 0 4.25rem; font-size: 20px; line-height: 1.6rem; }
+  .eckdaten dd { margin: 0; }
+  .bild { position: relative; overflow: hidden; }
+  .bild canvas, .bild img { display: block; width: 100%; image-rendering: pixelated; }
+  :root:not(.nacht) .nur-nacht, :root.nacht .nur-tag { display: none; }
+
+  .modus-knopf {
+    position: absolute;
+    top: 0;
+    right: calc(var(--rand) - .5rem);
+    min-width: 6.75rem;
+    padding: 0 .5rem .5rem;
+    background: none;
+    border: 0;
+    font-size: .9375rem;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  .modus-knopf canvas { width: 45px; margin: 0 auto .4rem; }
+  .modus-knopf span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
+  .modus-knopf:hover span { background: var(--tinte); color: var(--papier); }
+
+  /* ---------- Abschnitte: Jede Überschrift steht auf der Bodenlinie ---------- */
+  section { padding: 4.5rem var(--rand) 0; }
+  main { padding-bottom: 6rem; }
+  .innen { max-width: 75rem; margin: 0 auto; }
+  .streifen {
+    display: flex;
+    align-items: flex-end;
+    gap: 1rem;
+    border-bottom: var(--boden) solid var(--tinte);
+  }
+  h1, h2 { font-size: 25px; line-height: 1; }
+  h1 { line-height: 1.3; text-wrap: balance; }
+  h2 { white-space: nowrap; }
+  .streifen h2 { padding-bottom: 2px; }
+  .streifen canvas { flex: 1; min-width: 0; height: 90px; image-rendering: pixelated; }
+  .inhalt { padding-top: 2rem; }
+
+  .gross { max-width: 34ch; font-size: clamp(1.375rem, 1rem + 1.6vw, 2rem); line-height: 1.35; text-wrap: pretty; }
+  .absaetze > * + * { margin-top: 1rem; }
+  .spalten { display: grid; gap: 2.25rem; }
+  .spalten h3 { margin-bottom: .5rem; }
+  .spalten p + p, .spalten ul + p { margin-top: .75rem; }
+  .spalten ul { padding: 0; list-style: none; }
+
+  /* Rahmen mit Pixelecken */
+  .pixelrahmen {
+    margin: var(--boden);
+    background: var(--papier);
+    box-shadow: 0 calc(-1 * var(--boden)) var(--tinte), 0 var(--boden) var(--tinte),
+                calc(-1 * var(--boden)) 0 var(--tinte), var(--boden) 0 var(--tinte);
+  }
+  .knopf {
+    display: inline-block;
+    margin: var(--boden);
+    padding: .65rem 1.1rem;
+    border: 0;
+    background: var(--tinte);
+    color: var(--papier);
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 calc(-1 * var(--boden)) var(--tinte), 0 var(--boden) var(--tinte),
+                calc(-1 * var(--boden)) 0 var(--tinte), var(--boden) 0 var(--tinte);
+  }
+  .knopf:hover { background: var(--papier); color: var(--tinte); }
+  address + .knopf { margin-top: 1.1rem; }
+
+  .karte { display: grid; place-items: center; height: 15rem; margin-top: 3rem; }
+  .karte:has(iframe) { height: 24rem; }
+  .karte iframe { display: block; width: 100%; height: 100%; border: 0; filter: grayscale(1); }
+  .nacht .karte iframe { filter: grayscale(1) invert(1); }
+  .karte-hinweis { padding: 1rem; text-align: center; }
+  .karte-hinweis p { margin: 1rem auto 0; max-width: 22rem; font-size: .9375rem; }
+
+  .hotels { margin-top: 1.5rem; padding: 0; list-style: none; }
+  .hotels li {
+    display: grid;
+    grid-template-columns: 5rem minmax(0, 1fr);
+    gap: .35rem 1rem;
+    padding: 1.25rem 0;
+    border-top: 1px solid var(--tinte);
+  }
+  .hotels li:last-child { border-bottom: 1px solid var(--tinte); }
+  .weg { font-size: 20px; line-height: 1.5rem; white-space: nowrap; }
+  .hotels h4 { font-size: 1.1875rem; line-height: 1.5rem; }
+  .preise { grid-column: 2; font-variant-numeric: tabular-nums; }
+
+  .fragen { max-width: 50rem; padding-top: 1rem; }
+  details { border-bottom: 1px solid var(--tinte); }
+  summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding: 1.1rem 0;
+    font-size: 1.1875rem;
+    line-height: 1.4;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
+  /* Pixel-Plus, wird beim Öffnen zum Minus */
+  summary::after {
+    content: "";
+    flex: none;
+    width: 15px;
+    height: 15px;
+    margin-top: .35rem;
+    background:
+      linear-gradient(var(--tinte) 0 0) center / 15px 3px no-repeat,
+      linear-gradient(var(--tinte) 0 0) center / 3px 15px no-repeat;
+  }
+  details[open] summary::after { background: linear-gradient(var(--tinte) 0 0) center / 15px 3px no-repeat; }
+  details p { max-width: 40rem; padding: 0 2.5rem 1.4rem 0; }
+
+  /* ---------- Laptop ---------- */
+  @media (min-width: 50rem) {
+    /* Wann und Wo stehen im Himmel über der Szene. */
+    .eckdaten {
+      position: absolute;
+      z-index: 1;
+      top: calc(var(--s, 2) * 18px);
+      left: 50%;
       display: flex;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      background: #f3f5f0;
-      color: #2f3e34;
-      font-family: Georgia, "Times New Roman", serif;
+      gap: clamp(2rem, 5vw, 5rem);
+      padding: 0;
+      transform: translateX(-50%);
+      white-space: nowrap;
+      font-size: clamp(1.0625rem, .6rem + .95vw, 1.5rem);
     }
-    main {
-      padding: 2rem;
+    /* Heller Grund, damit die Lichtstrahlen nachts nicht durch den Text laufen */
+    .eckdaten div { display: block; padding: .5rem .75rem; background: var(--papier); }
+    .eckdaten div + div { margin: 0; }
+    .eckdaten dt { margin-bottom: .6rem; font-size: 30px; line-height: 1; }
+    .modus-knopf canvas { width: 60px; }
+
+    section { padding-top: 7rem; }
+    main { padding-bottom: 9rem; }
+    h1, h2 { font-size: 50px; }
+    h1 { font-size: 40px; }
+    .streifen h2 { padding-bottom: 5px; }
+    .streifen { gap: 2rem; }
+    .streifen canvas { height: 120px; }
+    .inhalt { padding-top: 3rem; }
+    #willkommen .innen { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+    #willkommen .inhalt { padding-top: 0; }
+    .anreise { grid-template-columns: 1fr 1fr 1.3fr; gap: 3rem; }
+    .karte:has(iframe) { height: 30rem; }
+    .uebernachtung { grid-template-columns: 1fr 2fr; gap: 4rem; }
+    .hotels li { grid-template-columns: 5.5rem minmax(0, 1fr) 12rem; }
+    .preise { grid-column: 3; grid-row: 1; }
+  }
+
+  /* ---------- Smartphone ---------- */
+  @media (max-width: 49.99rem) {
+    .js .hamburger { display: block; }
+    .js .menue {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      padding: .5rem 0 1rem;
+      background: var(--papier);
+      border-bottom: var(--boden) solid var(--tinte);
     }
-    h1 {
-      margin: 0 0 1.5rem;
-      font-size: clamp(2.5rem, 10vw, 5rem);
-      font-weight: normal;
-      line-height: 1.1;
-    }
-    p {
-      margin: 0.5rem 0;
-      font-size: 1.2rem;
-      line-height: 1.6;
-    }
-  </style>
+    .js .menue.auf { display: block; }
+    .js .menue ul { display: block; }
+    .js .menue a { padding: .8rem var(--rand); font-size: 25px; }
+    .js .menue li:last-child a { margin: 0; }
+    html:not(.js) .kopf { position: static; }
+    html:not(.js) .kopf-innen { flex-wrap: wrap; }
+    html:not(.js) .menue ul { flex-wrap: wrap; }
+  }
+
+  /* Sehr schmale Handys */
+  @media (max-width: 22.5rem) {
+    .eckdaten { font-size: 1rem; }
+    .modus-knopf canvas { width: 30px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+</style>
+<script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
-  <main>
-    <h1>Jana &amp; Aurel</h1>
-    <p>Wir heiraten!</p>
-    <p>Hier entsteht unsere Hochzeitswebsite.</p>
-  </main>
+<body id="oben">
+
+<header class="kopf">
+  <div class="kopf-innen">
+    <a class="name" href="#oben">Jana &amp; Aurel</a>
+    <button class="hamburger" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menue">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menue" id="menue" aria-label="Hauptmenü">
+      <ul>
+        <li><a href="#willkommen">Willkommen</a></li>
+        <li><a href="#anreise">Anreise</a></li>
+        <li><a href="#uebernachtung">Übernachtung</a></li>
+        <li><a href="#fotos">Fotos</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="held">
+  <dl class="eckdaten">
+    <div><dt>Wann</dt><dd>Samstag, 14. August 2027<br>ab 16&nbsp;Uhr, Open End</dd></div>
+    <div><dt>Wo</dt><dd>Notweg 102<br>45770 Marl</dd></div>
+  </dl>
+  <div class="bild">
+    <!--
+      EIGENES GIF EINSETZEN:
+      Beide GIFs neben diese Datei legen und die folgende <canvas>-Zeile ersetzen durch:
+      <img class="nur-tag" src="tag.gif" alt="Figuren am Lagerfeuer">
+      <img class="nur-nacht" src="nacht.gif" alt="Figuren tanzen nachts am Lagerfeuer">
+    -->
+    <canvas id="szene" width="400" height="200" role="img" aria-label="Pixelbild: Vier Figuren am Lagerfeuer zwischen Zelten, Bäumen und einem Foodtruck"></canvas>
+
+    <button class="modus-knopf" type="button">
+      <canvas id="kugel" width="15" height="21" aria-hidden="true"></canvas>
+      <span id="modus-name">Nacht-Modus</span>
+    </button>
+  </div>
+</div>
+
+<main>
+
+  <section id="willkommen">
+    <div class="innen">
+      <h1>Willkommen zu unserer Hochzeitsfeier!</h1>
+      <div class="inhalt absaetze gross">
+        <!-- TODO: vorläufiger Willkommenstext, wird noch neu formuliert (siehe todo.txt) -->
+        <p>Wir heiraten und möchten das mit euch feiern. Die Trauung liegt dann schon hinter uns, es geht also direkt mit dem Fest los.</p>
+        <p>Hier findet ihr alles zu Anreise und Übernachtung und Antworten auf die häufigsten Fragen.</p>
+        <p>Wir freuen uns auf euch!<br>Jana &amp; Aurel</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="anreise">
+    <div class="innen">
+      <div class="streifen"><h2>Anreise</h2><canvas data-szene="zug" aria-hidden="true"></canvas></div>
+      <div class="inhalt">
+        <div class="spalten anreise">
+          <div>
+            <h3>Adresse</h3>
+            <address>Notweg 102<br>45770 Marl</address>
+            <a class="knopf" href="https://www.google.com/maps/dir/?api=1&amp;destination=Notweg%20102%2C%2045770%20Marl" target="_blank" rel="noopener noreferrer">Route in Google Maps öffnen</a>
+          </div>
+          <div>
+            <h3>Parken</h3>
+            <!-- TODO: Parkplätze eintragen, sobald geklärt (siehe todo.txt) -->
+            <p>Wo ihr parken könnt, ergänzen wir hier noch.</p>
+          </div>
+          <div>
+            <h3>Mit der Bahn</h3>
+            <p>Zwei Bahnhöfe liegen in der Nähe:</p>
+            <ul>
+              <li><strong>Marl-Sinsen</strong>, ca. 4 km entfernt</li>
+              <li><strong>Recklinghausen Hbf</strong>, ca. 7 km entfernt</li>
+            </ul>
+            <p>Die nächste Haltestelle heißt <strong>Zur Loemühle</strong>. Von dort sind es etwa 900 m zu Fuß.</p>
+          </div>
+        </div>
+        <div class="karte pixelrahmen" id="karte">
+          <div class="karte-hinweis">
+            <button class="knopf" type="button" id="karte-laden">Karte anzeigen</button>
+            <p>Die Karte kommt von Google Maps. Beim Anzeigen werden Daten an Google übertragen.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="uebernachtung">
+    <div class="innen">
+      <div class="streifen"><h2>Übernachtung</h2><canvas data-szene="zelte" aria-hidden="true"></canvas></div>
+      <div class="inhalt spalten uebernachtung">
+        <div>
+          <h3>Zelten</h3>
+          <!-- TODO: Wohnwagen ergänzen, sobald geklärt (siehe todo.txt) -->
+          <p>Ihr könnt direkt auf dem Gelände zelten. Bringt einfach euer Zelt mit, anmelden müsst ihr euch dafür nicht. Ob auch Wohnwagen möglich sind, klären wir noch.</p>
+        </div>
+        <div>
+          <h3>Hotels</h3>
+          <p>Diese Hotels liegen in der Nähe. Die Entfernungen sind ungefähr und gelten bis zur Feier. Preise können sich ändern, fragt also am besten direkt beim Hotel nach.</p>
+          <ul class="hotels">
+            <li>
+              <span class="weg">1 km</span>
+              <div>
+                <h4><a href="https://www.loemuehle.com/hotel.html" target="_blank" rel="noopener noreferrer">Hotel Loemühle</a></h4>
+                <p>Loemühlenweg 221, 45770 Marl</p>
+              </div>
+              <p class="preise">Einzelzimmer ab 74&nbsp;€<br>Doppelzimmer ab 129&nbsp;€</p>
+            </li>
+            <li>
+              <span class="weg">2 km</span>
+              <div>
+                <h4><a href="https://lipper-hof.com/hotel/" target="_blank" rel="noopener noreferrer">Lipper Hof</a></h4>
+                <p>Lipper Weg 86, 45770 Marl</p>
+              </div>
+              <p class="preise">Einzelzimmer ab 60&nbsp;€<br>Doppelzimmer ab 75&nbsp;€<br>Dreibettzimmer ab 90&nbsp;€</p>
+            </li>
+            <li>
+              <span class="weg">3 km</span>
+              <div>
+                <h4><a href="https://www.alte-schule-recklinghausen.de/" target="_blank" rel="noopener noreferrer">Gästehaus Alte Schule</a></h4>
+                <p>Bockholter Str. 385, 45659 Recklinghausen</p>
+              </div>
+              <p class="preise">Einzelzimmer ab 87&nbsp;€<br>Doppelzimmer ab 98&nbsp;€</p>
+            </li>
+            <li>
+              <span class="weg">6,5 km</span>
+              <div>
+                <h4><a href="https://beckyskolpinghaus.de/beckys-hostel/" target="_blank" rel="noopener noreferrer">Becky’s Kolpinghaus</a></h4>
+                <p>Herzogswall 38, 45657 Recklinghausen</p>
+              </div>
+              <p class="preise">Einzelzimmer ab 55&nbsp;€<br>Doppelzimmer ab 65&nbsp;€</p>
+            </li>
+            <li>
+              <span class="weg">6,5 km</span>
+              <div>
+                <h4><a href="https://aspire-hotels.com/palais/de/zimmer/" target="_blank" rel="noopener noreferrer">Aspire Palais</a></h4>
+                <p>Löhrhof 8, 45657 Recklinghausen</p>
+              </div>
+              <p class="preise">Einzelzimmer ab 55&nbsp;€<br>Doppelzimmer ab 65&nbsp;€</p>
+            </li>
+            <li>
+              <span class="weg">6,5 km</span>
+              <div>
+                <h4><a href="https://www.ihg.com/holidayinnexpress/hotels/de/de/recklinghausen/zplmt/hoteldetail" target="_blank" rel="noopener noreferrer">Holiday Inn Express</a></h4>
+                <p>Herrenstraße 8, 45657 Recklinghausen</p>
+              </div>
+              <p class="preise">Einzelzimmer ab 96&nbsp;€<br>Doppelzimmer ab 106&nbsp;€</p>
+            </li>
+            <li>
+              <span class="weg">6,5 km</span>
+              <div>
+                <h4><a href="https://www.parkhotel-engelsburg.de/" target="_blank" rel="noopener noreferrer">Parkhotel Engelsburg Best Western</a></h4>
+                <p>Augustinessenstraße 10, 45657 Recklinghausen</p>
+              </div>
+              <p class="preise">Einzelzimmer ab 95&nbsp;€<br>Doppelzimmer ab 132&nbsp;€</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fotos">
+    <div class="innen">
+      <div class="streifen"><h2>Fotos</h2><canvas data-szene="foto" aria-hidden="true"></canvas></div>
+      <div class="inhalt gross">
+        <!-- TODO: Fotoaustausch einrichten, Ablauf wird noch geklärt (siehe todo.txt) -->
+        <p>Nach der Feier könnt ihr hier Fotos mit uns austauschen. Wie das geht, erfahrt ihr dann an dieser Stelle.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="innen">
+      <div class="streifen"><h2>FAQ</h2><canvas data-szene="frage" aria-hidden="true"></canvas></div>
+      <div class="fragen">
+        <details>
+        <summary>Bis wann sollen wir zu- oder absagen?</summary>
+        <p>Bitte gebt uns bis zum <strong>30. April 2027</strong> Bescheid, auf den üblichen Wegen: per Mail, WhatsApp oder Telefon. Sagt uns dabei, wer von euch kommt. Auch über eine kurze Absage sind wir froh, weil sie uns beim Planen hilft.</p>
+      </details>
+        <details>
+        <summary>Was ist, wenn uns kurzfristig etwas dazwischenkommt?</summary>
+        <p>Das kann passieren! Meldet euch dann bitte so früh wie möglich bei Jana oder Aurel, auf den üblichen Wegen.</p>
+      </details>
+        <details>
+        <summary>Dürfen wir unsere Kinder mitbringen?</summary>
+        <p>Ja, sehr gerne! Sagt uns bei der Zusage bitte, wie viele Kinder mitkommen und wie alt sie sind, damit wir Plätze und Essen einplanen können.</p>
+      </details>
+        <details>
+        <summary>Darf ich eine Begleitung mitbringen?</summary>
+        <p>Eingeladen sind alle, die auf eurer Einladung stehen. Seid ihr unsicher, ob eure Begleitung mitgemeint ist? Dann fragt uns einfach.</p>
+      </details>
+        <details>
+        <summary>Was sollen wir anziehen?</summary>
+        <p>Kommt so, dass ihr euch wohlfühlt und gut tanzen könnt. Bitte denkt dran, dass die Party draußen stattfindet und es gegebenenfalls regnen kann.</p>
+      </details>
+        <details>
+        <summary>Was gibt es zu essen und zu trinken?</summary>
+        <p>Es gibt vegetarisches und veganes Essen und eine offene Bar.</p>
+      </details>
+        <details>
+        <summary>Was ist mit Allergien und Unverträglichkeiten?</summary>
+        <p>Schreibt uns das bitte gleich bei eurer Zusage. Wir geben es an die Küche weiter. Bei schweren Allergien meldet euch bitte zusätzlich persönlich bei uns, damit wir alles in Ruhe klären können.</p>
+      </details>
+        <details>
+        <summary>Was ist, wenn es regnet?</summary>
+        <p>Dann feiern wir trotzdem! Es gibt Zelte, Pavillons und andere Möglichkeiten zum Unterstellen.</p>
+      </details>
+        <details>
+        <summary>Wie kommen wir nachts zum Hotel?</summary>
+        <p>Je nach Hotel zu Fuß oder mit dem Taxi. Wie weit es jeweils ist, steht unter <a href="#uebernachtung">Übernachtung</a>.</p>
+      </details>
+        <details>
+        <summary>Wo finden wir nach der Feier die Fotos?</summary>
+        <p>Hier auf der Seite unter <a href="#fotos">Fotos</a>. Schaut nach der Feier gerne wieder vorbei!</p>
+      </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script>
+(function () {
+  'use strict';
+  var wurzel = document.documentElement;
+
+  /* ---------- Hamburger-Menü ---------- */
+  var hamburger = document.querySelector('.hamburger');
+  var menue = document.getElementById('menue');
+
+  function setzeMenue(auf) {
+    menue.classList.toggle('auf', auf);
+    hamburger.setAttribute('aria-expanded', String(auf));
+  }
+  hamburger.addEventListener('click', function () {
+    setzeMenue(!menue.classList.contains('auf'));
+  });
+  menue.addEventListener('click', function (e) {
+    if (e.target.closest('a')) setzeMenue(false);
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.kopf')) setzeMenue(false);
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menue.classList.contains('auf')) {
+      setzeMenue(false);
+      hamburger.focus();
+    }
+  });
+
+  /* ---------- Karte erst nach Klick laden ---------- */
+  document.getElementById('karte-laden').addEventListener('click', function () {
+    var rahmen = document.createElement('iframe');
+    rahmen.src = 'https://www.google.com/maps?q=Notweg%20102%2C%2045770%20Marl&hl=de&output=embed';
+    rahmen.title = 'Google Maps: Notweg 102, 45770 Marl';
+    document.getElementById('karte').replaceChildren(rahmen);
+    rahmen.focus();
+  });
+
+  /* ---------- Pixel-Werkzeug ---------- */
+  function farben() {
+    return nacht ? { tinte: '#fff', papier: '#000' } : { tinte: '#000', papier: '#fff' };
+  }
+  function Stift(leinwand) {
+    var c = leinwand.getContext('2d');
+    var s = {
+      farbe: function (f) { c.fillStyle = f; },
+      punkt: function (x, y, b, h) { c.fillRect(Math.round(x), Math.round(y), b || 1, h || 1); },
+      linie: function (x0, y0, x1, y1, dicke) {
+        var n = Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0), 1);
+        for (var i = 0; i <= n; i++) {
+          s.punkt(x0 + (x1 - x0) * i / n, y0 + (y1 - y0) * i / n, dicke, dicke);
+        }
+      }
+    };
+    return s;
+  }
+
+  var nacht = false;
+  var takt = 0;
+  var BODEN = 176;   // Höhe der Bodenlinie im aktuellen Bild
+  var z;             // Stift für das aktuelle Bild
+
+  function wippen(versatz, staerke) { return Math.sin(takt / 6 + versatz) * staerke; }
+
+  function tanne(x, hoehe, versatz, f) {
+    // Die Spitze wippt am stärksten, der Stamm steht still.
+    var w = wippen(versatz, 5);
+    var fuss = BODEN - 9;
+    z.farbe(f.tinte);
+    z.punkt(x - 2, fuss, 5, 9);
+    for (var i = 0; i < hoehe; i++) {
+      var anteil = i / hoehe;
+      var breite = 1 + (i % 15) * 0.55 + anteil * hoehe * 0.14;
+      var mitte = Math.round(x + w * (1 - anteil) * (1 - anteil));
+      var b = Math.round(breite);
+      z.farbe(f.tinte);
+      z.punkt(mitte - b, fuss - hoehe + i, b * 2 + 1, 1);
+      // Helle Kanten unter den Zweigen
+      if (i % 15 === 1 && i > 15) {
+        z.farbe(f.papier);
+        for (var q = -b + 2; q < b; q += 3) z.punkt(mitte + q, fuss - hoehe + i, 2, 1);
+      }
+    }
+  }
+
+  // Baumkrone aus Kreisen [dx, dy, r]; muster(x, y) entscheidet, welche Pixel hell bleiben.
+  function krone(x, y, kreise, w, f, muster) {
+    var oben = 0, unten = 0;
+    kreise.forEach(function (k) { oben = Math.min(oben, k[1] - k[2]); unten = Math.max(unten, k[1] + k[2]); });
+    function innen(dx, dy) {
+      return kreise.some(function (k) {
+        return (dx - k[0]) * (dx - k[0]) + (dy - k[1]) * (dy - k[1]) <= k[2] * k[2];
+      });
+    }
+    for (var dy = oben; dy <= unten; dy++) {
+      var schub = Math.round(w * (unten - dy) / (unten - oben));
+      for (var dx = -32; dx <= 32; dx++) {
+        if (!innen(dx, dy)) continue;
+        var rand = !innen(dx - 1, dy) || !innen(dx + 1, dy) || !innen(dx, dy - 1) || !innen(dx, dy + 1);
+        z.farbe(!rand && muster(dx + 64, dy + 128) ? f.papier : f.tinte);
+        z.punkt(x + dx + schub, y + dy);
+      }
+    }
+  }
+
+  function laubbaum(x, f) {
+    z.farbe(f.tinte);
+    z.punkt(x - 3, BODEN - 34, 6, 34);
+    z.punkt(x - 5, BODEN - 3, 10, 3);
+    z.linie(x, BODEN - 26, x - 12, BODEN - 40, 2);
+    z.linie(x, BODEN - 28, x + 11, BODEN - 42, 2);
+    krone(x, BODEN - 52, [[-11, 4, 11], [11, 3, 12], [-7, -10, 12], [8, -12, 11], [0, -2, 13], [0, -20, 9]],
+      wippen(1.4, 4), f, function (a, b) {
+        // Verstreute helle Blätter, zwei Pixel breit
+        var zufall = Math.sin(Math.floor(a / 2) * 12.9 + b * 78.2) * 437.5;
+        return zufall - Math.floor(zufall) < 0.13;
+      });
+  }
+
+  function pappel(x, hoehe, f) {
+    z.farbe(f.tinte);
+    z.punkt(x - 1, BODEN - 14, 3, 14);
+    var w = wippen(2.6, 7);
+    for (var i = 0; i < hoehe; i++) {
+      var t = i / hoehe;
+      var b = Math.round(8 * Math.pow(Math.sin(Math.PI * Math.min(1, t * 0.95)), 0.7) + (i > 4 && i % 5 < 2 ? 1 : 0));
+      var m = Math.round(x + w * (1 - t) * (1 - t));
+      for (var q = -b; q <= b; q++) {
+        z.farbe(Math.abs(q) < b - 1 && (q + i * 2 + 60) % 6 === 0 ? f.papier : f.tinte);
+        z.punkt(m + q, BODEN - 12 - hoehe + i);
+      }
+    }
+  }
+
+  function birke(x, f) {
+    // Heller Stamm mit dunklen Streifen, lichte Krone mit hängenden Zweigen
+    var w = wippen(3.4, 4);
+    krone(x, BODEN - 54, [[-7, 4, 9], [7, 3, 9], [0, -8, 10], [0, -17, 6]], w, f,
+      function (a, b) { return (a + b) % 2 === 0 || (a * 3 + b) % 7 === 0; });
+    z.farbe(f.tinte);
+    for (var i = -3; i <= 3; i++) {
+      var lang = 10 + (i * i * 5) % 9;
+      for (var j = 0; j < lang; j += 2) {
+        z.punkt(x + i * 5 + Math.round(wippen(3.4 + i, 2) * j / lang), BODEN - 45 + j, 1, 1);
+      }
+    }
+    z.punkt(x - 3, BODEN - 52, 6, 52);
+    z.farbe(f.papier);
+    z.punkt(x - 2, BODEN - 52, 4, 52);
+    z.farbe(f.tinte);
+    for (i = 0; i < 8; i++) z.punkt(x - 2 + (i % 2) * 2, BODEN - 48 + i * 6, 2, 2);
+  }
+
+  function zelt(x, b, h, f) {
+    z.farbe(f.papier);
+    for (var i = 0; i <= h; i++) z.punkt(x - b * i / h, BODEN - h + i, Math.round(2 * b * i / h) + 1, 1);
+    z.farbe(f.tinte);
+    z.linie(x + 4, BODEN - h - 7, x - b, BODEN - 2, 2);
+    z.linie(x - 4, BODEN - h - 7, x + b, BODEN - 2, 2);
+    // Nähte auf der Plane
+    for (i = 10; i < h; i += 3) {
+      z.punkt(x - b * i / h * 0.62, BODEN - h + i, 1, 2);
+      z.punkt(x + b * i / h * 0.62, BODEN - h + i, 1, 2);
+    }
+    // Eingang
+    for (i = 0; i < h - 12; i++) {
+      var w = i * b / h * 0.42;
+      z.punkt(x - w, BODEN - h + 12 + i, Math.round(w * 2) + 1, 1);
+    }
+  }
+
+  function feuer(x, f) {
+    var b = 14;
+    for (var dx = -b; dx <= b; dx++) {
+      var form = Math.cos(dx / b * Math.PI / 2);
+      var h = form * 34 + Math.sin(takt * 0.9 + dx * 0.8) * 4 * form + Math.sin(takt * 1.7 + dx * 0.35) * 3 * form;
+      for (var y = 0; y < h; y++) {
+        var t = y / h;
+        // Unten heller Kern, außen dichte Flamme, nach oben hin Pixelraster
+        var kern = t < 0.5 && Math.abs(dx) < 6 * (1 - t * 1.6);
+        z.farbe(kern ? f.papier : f.tinte);
+        if (kern || t < 0.6 || (dx + y + takt + 40) % 2 === 0) z.punkt(x + dx, BODEN - 8 - y);
+      }
+    }
+    z.farbe(f.tinte);
+    for (var k = 0; k < 5; k++) {
+      var s = (takt + k * 8) % 40;
+      z.punkt(x - 10 + k * 5 + Math.sin(s / 4 + k) * 4, BODEN - 44 - s * 1.2, 2, 2);
+    }
+    z.linie(x - 18, BODEN - 3, x + 16, BODEN - 10, 3);
+    z.linie(x + 16, BODEN - 3, x - 18, BODEN - 10, 3);
+  }
+
+  /* Posen. Nachts wird getanzt (POSEN), tagsüber geht es ruhig zu (POSEN_TAG). Arme relativ zur Schulter, Beine relativ zum Boden unter der Figur:
+     [Ellbogen x, y, Hand x, y] und [Knie x, y, Fuß x, y]; dazu Hüftschwung und Sprunghöhe. */
+  var POSEN = [
+    { al: [-7, -1, -9, -11],  ar: [7, -1, 9, -11],  bl: [-4, -9, -6, 0],  br: [4, -9, 6, 0],   hueft: 0,  hoch: 0 },
+    { al: [-6, 5, -12, 2],    ar: [6, -5, 11, -13], bl: [-4, -9, -4, 0],  br: [7, -10, 11, -5], hueft: 2,  hoch: 1 },
+    { al: [-7, 1, -13, -3],   ar: [7, 1, 13, -3],   bl: [-5, -9, -8, -1], br: [5, -9, 8, -1],  hueft: 0,  hoch: 5 },
+    { al: [-6, -5, -11, -13], ar: [6, 5, 12, 2],    bl: [-7, -10, -11, -5], br: [4, -9, 4, 0], hueft: -2, hoch: 1 }
+  ];
+  // Tagsüber: ruhig dastehen, das Gewicht verlagern, mit den Händen erzählen, winken
+  var POSEN_TAG = [
+    { al: [-5, 6, -7, 13],  ar: [5, 6, 7, 13],   bl: [-2, -9, -4, 0], br: [2, -9, 4, 0], hueft: 0,  hoch: 0 },
+    { al: [-5, 6, -8, 12],  ar: [6, 5, 12, 1],   bl: [-2, -9, -4, 0], br: [4, -9, 5, 0], hueft: 2,  hoch: 0 },
+    { al: [-5, 6, -7, 13],  ar: [6, 6, 10, 10],  bl: [-2, -9, -4, 0], br: [2, -9, 4, 0], hueft: 0,  hoch: 0 },
+    { al: [-7, 2, -11, -7], ar: [5, 6, 7, 13],   bl: [-4, -9, -5, 0], br: [2, -9, 4, 0], hueft: -2, hoch: 0 }
+  ];
+
+  function pose(versatz) {
+    var posen = nacht ? POSEN : POSEN_TAG;
+    var schritte = nacht ? 4 : 14; // Zwischenbilder pro Pose
+    var t = takt + versatz * schritte;
+    var n = Math.floor(t / schritte);
+    var a = posen[n % 4], b = posen[(n + 1) % 4];
+    var m = (t % schritte) / schritte;
+    // Tagsüber wird jede Pose kurz gehalten und dann weich gewechselt.
+    if (!nacht) { m = Math.max(0, m * 2 - 1); m = m * m * (3 - 2 * m); }
+    function misch(u, v) {
+      return Array.isArray(u) ? u.map(function (n, i) { return misch(n, v[i]); }) : u + (v - u) * m;
+    }
+    return {
+      al: misch(a.al, b.al), ar: misch(a.ar, b.ar), bl: misch(a.bl, b.bl), br: misch(a.br, b.br),
+      hueft: misch(a.hueft, b.hueft), hoch: misch(a.hoch, b.hoch)
+    };
+  }
+
+  // kleid: undefined (ohne), 'dunkel' oder 'gepunktet'
+  function figur(x, versatz, f, kleid, feste) {
+    var p = feste || pose(versatz);
+    var fuss = BODEN - 2 - Math.round(p.hoch);
+    var hx = x + p.hueft, hy = fuss - 17, sy = fuss - 31;
+    function glied(x0, y0, g, bx, by) {
+      z.linie(x0, y0, bx + g[0], by + g[1], 2);
+      z.linie(bx + g[0], by + g[1], bx + g[2], by + g[3], 2);
+    }
+    z.farbe(f.tinte);
+    glied(hx, hy, p.bl, x, fuss);
+    glied(hx, hy, p.br, x, fuss);
+
+    if (kleid) {
+      // Enges Oberteil, schwingender Rock
+      for (var i = 0; i < 25; i++) {
+        var halb = i < 9 ? 3 - i * 0.12 : 2.5 + (i - 9) * 0.5;
+        var mitte = x + p.hueft * Math.min(1, i / 9) - (i > 9 ? p.hueft * (i - 9) * 0.13 : 0);
+        var l = Math.round(mitte - halb), b = Math.round(halb * 2) + 2;
+        z.farbe(f.tinte);
+        z.punkt(l, sy + i, b, 1);
+        if (kleid === 'gepunktet' && i > 10 && i < 23) {
+          z.farbe(f.papier);
+          z.punkt(l + 1, sy + i, b - 2, 1);
+          z.farbe(f.tinte);
+          if (i % 4 === 0) for (var q = 2 + (i % 8) / 2; q < b - 3; q += 5) z.punkt(l + q, sy + i, 2, 2);
+        }
+      }
+    } else {
+      z.linie(x, sy - 3, hx, hy, 2);
+    }
+    z.farbe(f.tinte);
+    z.punkt(x, sy - 4, 2, 5);
+    glied(x, sy + 1, p.al, x, sy + 1);
+    glied(x, sy + 1, p.ar, x, sy + 1);
+
+    // Kopf
+    var ky = sy - 9;
+    for (var dy = -5; dy <= 5; dy++) for (var dx = -5; dx <= 5; dx++) {
+      var d = dx * dx + dy * dy;
+      if (d > 29) continue;
+      z.farbe(d > 15 || (kleid && dy < -1) ? f.tinte : f.papier);
+      z.punkt(x + dx, ky + dy);
+    }
+    z.farbe(f.tinte);
+    z.punkt(x - 2, ky); z.punkt(x + 2, ky); z.punkt(x - 1, ky + 2, 3, 1);
+    if (kleid) {
+      // Lange Haare schwingen gegen die Hüfte
+      for (i = 0; i < 12; i++) {
+        var schwung = Math.round(-p.hueft * i / 8);
+        z.punkt(x - 6 + schwung, ky - 2 + i, 2, 1);
+        z.punkt(x + 5 + schwung, ky - 2 + i, 2, 1);
+      }
+    }
+  }
+
+  var ZEICHEN = {
+    F: ['111', '100', '110', '100', '100'], O: ['111', '101', '101', '101', '111'],
+    D: ['110', '101', '101', '101', '110'], B: ['110', '101', '110', '101', '110'],
+    I: ['111', '010', '010', '010', '111'], E: ['111', '100', '110', '100', '111'],
+    R: ['110', '101', '110', '101', '101']
+  };
+  function schrift(wort, x, y) {
+    wort.split('').forEach(function (b, n) {
+      ZEICHEN[b].forEach(function (zeile, j) {
+        for (var i = 0; i < 3; i++) if (zeile[i] === '1') z.punkt(x + n * 8 + i * 2, y + j * 2, 2, 2);
+      });
+    });
+  }
+  function kasten(x, y, b, h, f) {
+    z.farbe(f.tinte); z.punkt(x, y, b, h);
+    z.farbe(f.papier); z.punkt(x + 2, y + 2, b - 4, h - 4);
+    z.farbe(f.tinte);
+  }
+
+  function foodtruck(x, f) {
+    var y = BODEN - 58;
+    // Dampf aus der Küche
+    z.farbe(f.tinte);
+    for (var k = 0; k < 4; k++) {
+      var s = (takt + k * 6) % 24;
+      z.punkt(x + 54 + Math.sin(s / 3) * 2, y - 8 - s * 0.7, s > 12 ? 3 : 2, s > 12 ? 1 : 2);
+    }
+    z.punkt(x + 52, y - 5, 6, 5);
+    // Schild auf dem Dach
+    kasten(x + 6, y - 17, 39, 16, f);
+    schrift('FOOD', x + 10, y - 14);
+    // Fahrerhaus
+    z.farbe(f.papier); z.punkt(x + 62, y + 20, 16, 30);
+    z.farbe(f.tinte);
+    z.linie(x + 62, y + 18, x + 71, y + 18, 2);
+    z.linie(x + 71, y + 18, x + 78, y + 33, 2);
+    z.punkt(x + 78, y + 33, 2, 17);
+    z.punkt(x + 62, y + 48, 18, 2);
+    for (var i = 0; i < 11; i++) z.punkt(x + 65, y + 22 + i, Math.round(5 + i * 0.5), 1);
+    z.punkt(x + 76, y + 40, 3, 3);
+    // Aufbau
+    kasten(x, y, 64, 50, f);
+    // Theke mit Person am Fenster
+    z.punkt(x + 6, y + 12, 50, 16);
+    z.farbe(f.papier);
+    var kopf = x + 20 + Math.round(wippen(0, 2));
+    z.punkt(kopf, y + 15, 7, 7); z.punkt(kopf - 2, y + 23, 11, 5);
+    z.farbe(f.tinte); z.punkt(kopf + 2, y + 18); z.punkt(kopf + 4, y + 18);
+    // Bierkrug auf der Theke
+    z.farbe(f.papier);
+    z.punkt(x + 40, y + 19, 7, 9); z.punkt(x + 39, y + 17, 9, 3); z.punkt(x + 48, y + 21, 2, 1); z.punkt(x + 49, y + 21, 1, 5); z.punkt(x + 48, y + 25, 2, 1);
+    z.farbe(f.tinte);
+    z.punkt(x + 42, y + 22, 1, 4); z.punkt(x + 44, y + 22, 1, 4);
+    z.punkt(x + 3, y + 28, 56, 3);
+    // Gestreifte Markise
+    for (i = 0; i < 9; i++) {
+      z.farbe(f.tinte); z.punkt(x + 4 + i * 6, y + 4, 6, 10);
+      if (i % 2) { z.farbe(f.papier); z.punkt(x + 4 + i * 6, y + 5, 6, 8); }
+    }
+    z.farbe(f.tinte);
+    schrift('BIER', x + 16, y + 34);
+    // Räder
+    [x + 13, x + 66].forEach(function (rx) {
+      for (var dy = -7; dy <= 7; dy++) for (var dx = -7; dx <= 7; dx++) {
+        var d = dx * dx + dy * dy;
+        if (d > 52) continue;
+        z.farbe(d < 9 ? f.papier : f.tinte);
+        z.punkt(rx + dx, BODEN - 7 + dy);
+      }
+    });
+  }
+
+  /* ---------- Großes Bild: wird auf breiten Bildschirmen links und rechts verlängert ---------- */
+  var szene = document.getElementById('szene');
+  var szeneStift = szene && Stift(szene);
+  var knopf = document.querySelector('.modus-knopf');
+  var massstab = 2, breite = 400, versatzX = 0;
+  var kugelX = 372, kugelY = 14;
+
+  function messeSzene() {
+    var b = szene.parentNode.clientWidth;
+    massstab = b < 1200 ? b / 400 : (b >= 1600 && window.innerHeight >= 1000 ? 4 : 3);
+    breite = Math.ceil(b / massstab);
+    versatzX = Math.floor((breite - 400) / 2);
+    szene.width = breite;
+    szene.style.width = breite * massstab + 'px';
+    szene.getContext('2d').setTransform(1, 0, 0, 1, versatzX, 0);
+    wurzel.style.setProperty('--s', massstab);
+    kugelX = (knopf.offsetLeft + knopf.offsetWidth / 2) / massstab - versatzX;
+    kugelY = 42 / massstab;
+  }
+
+  function strahlen() {
+    // Lichtkegel von der Discokugel, langsam wandernd und gerastert.
+    var weit = breite * 0.6;
+    for (var s = 0; s < 5; s++) {
+      var w = 1.75 + s * 0.32 + Math.sin(takt / 16 + s) * 0.12;
+      for (var r = 24; r < weit; r++) {
+        var b = r * 0.045;
+        for (var q = -b; q <= b; q++) {
+          var x = Math.round(kugelX / 2 + Math.cos(w) * r - Math.sin(w) * q);
+          var y = Math.round(kugelY / 2 + Math.sin(w) * r + Math.cos(w) * q);
+          if (y < BODEN / 2 && x % 2 === 0 && (x / 2 + y) % 4 === 0) z.punkt(x * 2, y * 2, 2, 2);
+        }
+      }
+    }
+  }
+
+  function zeichneSzene() {
+    var f = farben();
+    z = szeneStift;
+    BODEN = 176;
+    z.farbe(f.papier); z.punkt(-versatzX, 0, breite, 200);
+    z.farbe(f.tinte);
+    if (nacht) strahlen();
+    // Zusätzliche Bäume, nur auf breiten Bildschirmen zu sehen
+    for (var i = 0; i * 120 < versatzX; i++) {
+      var l = -i * 120, r = 400 + i * 120;
+      tanne(l - 92, 88, 2 + i, f); pappel(l - 18, 94, f); laubbaum(l - 52, f);
+      pappel(r + 88, 104, f); tanne(r + 22, 84, 4 + i, f); laubbaum(r + 56, f);
+    }
+    pappel(44, 116, f);
+    tanne(17, 102, 0, f);
+    laubbaum(76, f);
+    birke(384, f);
+    zelt(137, 16, 30, f);
+    zelt(109, 24, 42, f);
+    foodtruck(287, f);
+    feuer(215, f);
+    figur(162, 0, f);
+    figur(183, 2, f, 'dunkel');
+    figur(247, 1, f, 'gepunktet');
+    figur(270, 3, f);
+    z.farbe(f.tinte);
+    z.punkt(-versatzX, BODEN, breite, 3);
+    for (i = 0; i < breite / 8.7; i++) {
+      var gx = Math.floor(i * 0.618 * breite) % breite - versatzX, gy = BODEN + 8 + (i * 7) % 14;
+      if (i % 3) z.punkt(gx, gy, 3, 1);
+      else { z.punkt(gx, gy - 2, 1, 3); z.punkt(gx + 2, gy - 3, 1, 4); z.punkt(gx + 4, gy - 2, 1, 3); }
+    }
+  }
+
+  /* ---------- Kleine Bilder auf den Bodenlinien ---------- */
+  function wagen(x, b, f) {
+    var y = BODEN - 34;
+    kasten(x, y, b, 28, f);
+    for (var i = 0; i < Math.floor((b - 18) / 12); i++) z.punkt(x + 5 + i * 12, y + 6, 8, 8);
+    z.punkt(x + b - 11, y + 6, 7, 20);
+    z.punkt(x + 2, y + 18, b - 13, 2);
+    [x + 10, x + 18, x + b - 20, x + b - 12].forEach(function (rx) {
+      z.punkt(rx - 3, BODEN - 5, 6, 5); z.punkt(rx - 2, BODEN - 6, 4, 6);
+    });
+  }
+  function zug(b, f) {
+    // Fährt von links nach rechts durch; das Standbild zeigt ihn rechts im Bild.
+    var lang = 150;
+    var x = (b - 8 + takt * 2) % (b + lang + 40) - lang;
+    wagen(x, 72, f);
+    z.punkt(x + 72, BODEN - 12, 4, 3);
+    wagen(x + 76, 60, f);
+    // Schräge Front
+    for (var i = 0; i < 28; i++) z.punkt(x + 135, BODEN - 34 + i, 2 + Math.round(i * 0.45), 1);
+    z.farbe(f.papier); z.punkt(x + 137, BODEN - 12, 4, 3);
+    z.farbe(f.tinte);
+    // Stromabnehmer
+    z.linie(x + 30, BODEN - 36, x + 36, BODEN - 43, 2);
+    z.linie(x + 36, BODEN - 43, x + 30, BODEN - 50, 2);
+    z.punkt(x + 24, BODEN - 51, 14, 2);
+  }
+
+  function blitz(x, y) {
+    for (var i = 0; i < 8; i++) {
+      var w = i * Math.PI / 4;
+      z.linie(x + Math.cos(w) * 10, y + Math.sin(w) * 8, x + Math.cos(w) * 15, y + Math.sin(w) * 12, 2);
+    }
+  }
+  function foto(b, f) {
+    figur(b - 70, 0, f, 'dunkel');
+    figur(b - 48, 2, f);
+    // Wer fotografiert, hält still.
+    var x = b - 18;
+    figur(x, 0, f, undefined, {
+      al: [-7, 3, -5, -6], ar: [7, 3, 5, -6], bl: [-3, -9, -5, 0], br: [3, -9, 5, 0], hueft: 0, hoch: 0
+    });
+    kasten(x - 8, BODEN - 47, 17, 11, f);
+    z.punkt(x - 4, BODEN - 49, 6, 2);
+    z.punkt(x - 2, BODEN - 44, 6, 6);
+    z.farbe(f.papier); z.punkt(x, BODEN - 42, 2, 2);
+    z.farbe(f.tinte);
+    if (takt % 46 > 42) blitz(x, BODEN - 42);
+  }
+
+  function frage(b, f) {
+    var x = b - 22;
+    figur(x, 0, f, 'gepunktet');
+    // Sprechblase mit Fragezeichen
+    var l = x - 46, o = BODEN - 58;
+    kasten(l, o, 22, 22, f);
+    z.linie(l + 19, o + 20, l + 27, o + 25, 2);
+    ['01110', '10001', '00001', '00110', '00100', '00000', '00100'].forEach(function (zeile, j) {
+      for (var i = 0; i < 5; i++) if (zeile[i] === '1') z.punkt(l + 6 + i * 2, o + 4 + j * 2, 2, 2);
+    });
+  }
+
+  function zelte(b, f) {
+    laubbaumKlein(b - 14, f);
+    zelt(b - 46, 16, 28, f);
+    zelt(b - 78, 24, 40, f);
+    if (b > 150) { tanne(b - 122, 44, 1, f); tanne(b - 146, 34, 2, f); }
+  }
+  function laubbaumKlein(x, f) {
+    z.farbe(f.tinte);
+    z.punkt(x - 2, BODEN - 22, 4, 22);
+    krone(x, BODEN - 32, [[-5, 3, 7], [5, 2, 7], [0, -7, 8]], wippen(1, 3), f,
+      function (a, c) { return (a * 7 + c * 5) % 11 === 0; });
+  }
+
+  var MALER = { zug: zug, zelte: zelte, foto: foto, frage: frage };
+  var streifen = Array.prototype.map.call(document.querySelectorAll('[data-szene]'), function (c) {
+    return { c: c, stift: Stift(c), maler: MALER[c.dataset.szene], b: 0 };
+  });
+
+  function messeStreifen() {
+    streifen.forEach(function (s) {
+      s.c.width = s.b = Math.max(1, Math.round(s.c.clientWidth / (s.c.clientHeight / 60)));
+      s.c.height = 60;
+    });
+  }
+  function zeichneStreifen(s) {
+    s.c.getContext('2d').clearRect(0, 0, s.b, 60);
+    z = s.stift;
+    BODEN = 60;
+    var f = farben();
+    z.farbe(f.tinte);
+    s.maler(s.b, f);
+  }
+
+  /* ---------- Discokugel ---------- */
+  var k = Stift(document.getElementById('kugel'));
+  function zeichneKugel() {
+    var c = document.getElementById('kugel').getContext('2d');
+    c.clearRect(0, 0, 15, 21);
+    k.farbe(farben().tinte);
+    k.punkt(7, 0, 1, 6);
+    var dreh = nacht ? Math.floor(takt / 2) : 0;
+    for (var y = -7; y <= 7; y++) for (var x = -7; x <= 7; x++) {
+      var d = x * x + y * y;
+      if (d > 54) continue;
+      var rand = d > 38;
+      var kachel = (Math.floor((x + 7 + dreh) / 2) + Math.floor((y + 7) / 2)) % 2 === 0;
+      if (rand || kachel) k.punkt(x + 7, y + 13);
+    }
+  }
+
+  function sichtbar(el) {
+    var r = el.getBoundingClientRect();
+    return r.bottom > 0 && r.top < window.innerHeight;
+  }
+  function zeichne(alles) {
+    if (szene && (alles || sichtbar(szene))) zeichneSzene();
+    if (alles || sichtbar(knopf)) zeichneKugel();
+    streifen.forEach(function (s) { if (alles || sichtbar(s.c)) zeichneStreifen(s); });
+  }
+  function messe() {
+    if (szene) messeSzene();
+    messeStreifen();
+    zeichne(true);
+  }
+
+  knopf.addEventListener('click', function () {
+    nacht = !nacht;
+    wurzel.classList.toggle('nacht', nacht);
+    document.getElementById('modus-name').textContent = nacht ? 'Tag-Modus' : 'Nacht-Modus';
+    zeichne(true);
+  });
+
+  /* Wer im Gerät „Bewegung reduzieren“ eingestellt hat, sieht ein Standbild. */
+  var ruhig = window.matchMedia('(prefers-reduced-motion: reduce)');
+  messe();
+  window.addEventListener('resize', messe);
+  if (document.fonts) document.fonts.ready.then(messe);
+  setInterval(function () {
+    if (ruhig.matches || document.hidden) return;
+    takt++;
+    zeichne(false);
+  }, 110);
+})();
+</script>
 </body>
 </html>
